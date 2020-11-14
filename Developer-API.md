@@ -1,0 +1,1 @@
+Docs: [https://frengor.github.io/UltimateScoreboardsAPI/](https://frengor.github.io/UltimateScoreboardsAPI/)
