@@ -10,7 +10,7 @@
 * [Permissions](./Permissions)
 * [Placeholders](./Placeholders)
 
-***
+## Developers
 
 * [Developer API](./Developer-API)
   * [Start Guide](./Start-Guide)
