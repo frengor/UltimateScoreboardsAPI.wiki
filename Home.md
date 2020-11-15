@@ -1,4 +1,4 @@
-![Ultimate Scoreboards](https://i.imgur.com/Jchd8Mb.png)  
+![Ultimate Scoreboards](https://i.imgur.com/lYTkA79.png)  
 **Welcome to the UltimateScoreboards official wiki!**
 
 Here you'll find every information to get UltimateScorboards up and running.
