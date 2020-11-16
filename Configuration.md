@@ -11,7 +11,7 @@ For more information see the [config.yml page](./config.yml).
 
 The scoreboard folder contains a list of YAML files, which are the various scoreboards that will be loaded by the plugin.  
 To create a new scoreboard you can:
-* Create a new YAML file (e.g.: _myscoreboard.yml_) and fill it.
-* Run `ul createscoreboard <scoreboardname>` (e.g.: `ul createscoreboard myscoreboard.yml`).
+* Create a new YAML file (e.g. `myscoreboard.yml`) and fill it.
+* Run `ul createscoreboard <scoreboardname>` (e.g. `ul createscoreboard myscoreboard.yml`).
 
 For more information about the various sections of a scoreboard config file see the [relative wiki page](./Scoreboard-Config-File).
