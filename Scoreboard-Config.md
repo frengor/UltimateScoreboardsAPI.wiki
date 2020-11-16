@@ -14,4 +14,4 @@ In the upper part of a scoreboard config there are some options which modify the
 | `scoreboard-type` | `LONG`, `LITE`, `STATIC`, or `v1_13` (for more information see [Scoreboard Types](./Scoreboard-Types)) |
 | `update-frequency` | How many ticks should scoreboard update animations and placeholders (1 sec = 20 ticks) |
 | `per-player-scoreboard` | Whether scoreboard contains per-player options (like some placeholders)  |
-| `ensure-uniqueness` | Make sure that no line bugs and disappear in certain cases. For more information see the [Ensure Uniqueness Problem](./Ensure-Uniqueness-Problem) page |
+| `ensure-uniqueness` | Make sure that no line bugs and disappears in certain circumstances. For more information see the [Ensure Uniqueness Problem](./Ensure-Uniqueness-Problem) page |
