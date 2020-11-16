@@ -10,7 +10,7 @@ A scoreboard config may be thought as divided into three main parts: general set
 In the upper part of a scoreboard config there are some options which modify the entire scoreboard behaviour. They're grouped up in the following table.
 
 |  Field  |  Value  |
-| ------------------- | ------- |
+| ------- | ------- |
 | `scoreboard-type` | `LONG`, `LITE`, `STATIC`, or `v1_13` (for more information see [Scoreboard Types](./Scoreboard-Types)) |
 | `update-frequency` | How many ticks should scoreboard update animations and placeholders (1 sec = 20 ticks) |
 | `per-player-scoreboard` | Whether scoreboard contains per-player options (like some placeholders)  |
