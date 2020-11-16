@@ -9,7 +9,7 @@ For more information see the [config.yml page](./config.yml).
 
 ### Scoreboards folder
 
-The scoreboard folder contains a list of YAML files, which are the various scoreboards that will be loaded by the plugin.  
+The scoreboard folder (plugins/UltimateScoreboards/scoreboards) contains a list of YAML files, which are the various scoreboards that will be loaded by the plugin.  
 To create a new scoreboard you can:
 * Create a new YAML file (e.g. `myscoreboard.yml`) and fill it.
 * Run `ul createscoreboard <scoreboardname>` (e.g. `ul createscoreboard myscoreboard.yml`).
