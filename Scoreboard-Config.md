@@ -15,3 +15,7 @@ In the upper part of a scoreboard config there are some options which modify the
 | `update-frequency` | How many ticks should scoreboard update animations and placeholders (1 sec = 20 ticks) |
 | `per-player-scoreboard` | Whether scoreboard contains per-player options (like some placeholders)  |
 | `ensure-uniqueness` | Make sure that no line bugs and disappears in certain circumstances. For more information see the [Ensure Uniqueness Problem](./Ensure-Uniqueness-Problem) page |
+
+### Line Settings
+
+### Line description
