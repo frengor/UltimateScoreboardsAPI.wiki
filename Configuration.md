@@ -2,12 +2,12 @@ The UltimateScoreboard configuration is divided into two main parts:
 * The [config.yml](./config.yml).
 * The scoreboards folder.
 
-## config.yml
+### config.yml
 
 In the config.yml file you'll find all the basics options of the plugin.
 For more information see the [config.yml page](./config.yml).
 
-## Scoreboards folder
+### Scoreboards folder
 
 The scoreboard folder contains a list of YAML files, which are the various scoreboards that will be loaded by the plugin.  
 To create a new scoreboard you can:
