@@ -1,4 +1,4 @@
-Due to internal implementation issues, using either LONG or STATIC scoreboards can lead to problems with lines. This can lead to lines which randomly disappear.  
+Due to internal implementation issues, using either LONG or STATIC scoreboards can lead to problems with lines. This consists in lines which randomly disappear.  
 The problem derives from the fact that both LONG and STATIC scoreboard's lines are made up of three elements:  
 * A prefix (16 characters)
 * A central part (40 characters)
