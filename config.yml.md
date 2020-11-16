@@ -1,4 +1,4 @@
-This is how the default config.yml looks like:  
+Default config.yml:  
 ```yaml
 # Change the defualt scoreboard shown to players on join.
 default-scoreboard:
@@ -6,16 +6,13 @@ default-scoreboard:
   # EVERYONE - default scoreboard is shown to everyone.
   # PERM - default scoreboard is shown only if the player has a certain permission.
   type: EVERYONE
-  # Valid scoreboard file name in Scoreboards directory.
+  # Valid scoreboard file name in scoreboards directory.
   default-scoreboard-name: example
   # A permission for PERM method, ignored if default scoreboard type isn't PERM.
   permission: 'ultimatescoreboards.defscoreboard'
 
 # Whether the plugin should check for new versions.
 check-for-new-versions: true
-
-# Do not change or remove!!!
-config-version: 1
 ```
 
 Here is a detailed description of every section:
@@ -36,5 +33,10 @@ The permission required can be set in the `permission` field.
 
 | Field | Value |
 | :----------: | :----------: |
-| type | NONE, EVERYONE, or PERM |
-| default-scoreboard-name | The name  |
+| `type` | NONE, EVERYONE, or PERM |
+| `default-scoreboard-name` | The name of the default scoreboard. It should be the [name of a valid scoreboard](./Name-of-a-Scoreboard). |
+| `permission` | A valid permission |
+
+### check-for-new-versions
+
+Whether the plugin should check for updates. Can be either `true` or `false`.
