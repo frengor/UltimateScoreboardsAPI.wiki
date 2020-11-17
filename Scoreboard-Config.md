@@ -29,4 +29,27 @@ To actually describe the lines (their text, colors, ect.) see the line descripti
 ### Line descriptions
 
 The lines used inside the scoreboard can be described in the last part of a scoreboard config under the `lines` field.
-There are three types of line: `TEXT`, `SLIDING`, or `STEP`.
+There are three types of line: `TEXT`, `SLIDING`, and `STEP`. For more information about the various line types check out the [relative wiki page](./Scoreboards-Lines).
+
+**Example:**  
+```yaml
+lines:
+  textline:
+    type: TEXT
+    text: "&eThis &6is &5a &cline"
+    placeholders: false
+  slidingline:
+    type: SLIDING
+    text: "&5This line will slide!"
+    update-frequency: 1
+    skip-blanks: true
+    reverse: false
+    placeholders: false
+  stepline:
+    type: STEP
+    steps:
+      - "&eA Step Line"
+      - "&6A Step Line"
+    update-frequency: 1
+    placeholders: false
+```
