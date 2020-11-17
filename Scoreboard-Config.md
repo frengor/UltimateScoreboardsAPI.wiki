@@ -18,4 +18,15 @@ In the upper part of a scoreboard config there are some options which modify the
 
 ### Line Settings
 
-### Line description
+After the general settings there are two fields for setting the lines of the scoreboards.
+To actually describe the lines (their text, colors, ect.) see the line descriptions part of the config down below.
+
+|  Field  |  Value  |
+| ------- | ------- |
+| `title` | The title of the scoreboard. Can either be the name of a line descripted below or some text. |
+| `scoreboard-lines` | The list of the scoreboard lines. Every line can either be the name of a line descripted below or some text. |
+
+### Line descriptions
+
+The lines used inside the scoreboard can be described in the last part of a scoreboard config under the `lines` field.
+There are three types of line: `TEXT`, `SLIDING`, or `STEP`.
