@@ -1,5 +1,5 @@
 Due to internal implementation issues, using either LONG or STATIC scoreboards can lead to problems with lines. This consists in lines which randomly disappear.  
-The problem comes from the fact that both LONG and STATIC scoreboard's lines are made up of three elements:
+This happens because both LONG and STATIC scoreboard's lines are made up of three elements:
 
 * A prefix
 * A central part
