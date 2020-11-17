@@ -3,7 +3,7 @@
 * [Installing](./Installing)
 * [Configuration](./Configuration)
   * [config.yml](./config.yml)
-  * [Scoreboard Config File](./Scoreboard-Config-File)
+  * [Scoreboard Config](./Scoreboard-Config)
   * [Scoreboard Types](./Scoreboard-Types)
   * [Scoreboard Lines](./Scoreboards-Lines)
 * [Commands](./Commands)
