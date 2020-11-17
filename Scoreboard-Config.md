@@ -1,7 +1,7 @@
 A scoreboard config is a YAML file which describes everithing of a scoreboard. The [name of the scoreboard](./Name-of-a-Scoreboard) is the name of its file.  
 > **REMEMBER:** Scoreboard configs must be put inside the `plugins/UltimateScoreboards/scoreboards` folder in order to be loaded by the plugin.  
 
-In order to create a new scoreboard run `ul createscoreboard <scoreboardname>`, then edit the `<scoreboardname>.yml` file in scoreboards folder.
+In order to create a new scoreboard run the command `ul createscoreboard <scoreboardname>`, then edit the `<scoreboardname>.yml` file in scoreboards folder.
 
 A scoreboard config may be thought as divided into three main parts: general settings, lines settings, line descriptions.
 
