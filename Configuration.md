@@ -1,6 +1,6 @@
 The UltimateScoreboard configuration is divided into two main parts:  
-* The [config.yml](./config.yml).
-* The scoreboards folder.
+* [config.yml](./config.yml).
+* scoreboards folder.
 
 ### config.yml
 
