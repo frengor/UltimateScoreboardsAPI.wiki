@@ -34,7 +34,7 @@ The permission required can be set in the `permission` field.
 | Field | Value |
 | :----------: | :----------: |
 | `type` | NONE, EVERYONE, or PERM |
-| `default-scoreboard-name` | The name of the default scoreboard. It should be the [name of a valid scoreboard](./Name-of-a-Scoreboard). |
+| `default-scoreboard-name` | The name of the default scoreboard. It should be the [name of a scoreboard](./Name-of-a-Scoreboard). |
 | `permission` | A valid permission |
 
 ### check-for-new-versions
