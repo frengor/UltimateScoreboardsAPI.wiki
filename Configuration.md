@@ -15,4 +15,4 @@ To create a new scoreboard you can either:
 * Create a new YAML file (e.g. `myscoreboard.yml`) and fill it.
 * Run `ul createscoreboard <scoreboardname>` (e.g. `ul createscoreboard myscoreboard.yml`).
 
-For more information about the various sections of a scoreboard config see the [relative wiki page](./Scoreboard-Config-File).
+For more information about the various sections of a scoreboard config see the [relative wiki page](./Scoreboard-Config).
