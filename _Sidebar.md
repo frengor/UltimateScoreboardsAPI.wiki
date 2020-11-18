@@ -13,5 +13,5 @@
 ### Developers
 
 * [Developer API](./Developer-API)
-  * [Start Guide](./Start-Guide)
+  * [Start Guide](./Developer-API#start-guide)
   * [Usage](./Usage)
