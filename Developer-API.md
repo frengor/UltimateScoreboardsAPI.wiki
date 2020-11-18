@@ -4,8 +4,9 @@ UltimateScoreboards comes with an extensive and easy API to create and manage sc
  
 To see a complete usage guide check out the [API Usage](./API-Usage) page.
 
-The LATEST version of the API is the `1.0`.  
-Javadocs: <https://us-docs.frengor.com> ([alternative link](https://frengor.github.io/UltimateScoreboardsAPI/))
+The **LATEST version** of the API is the `1.0`.
+
+**Javadocs:** <https://us-docs.frengor.com> ([alternative link](https://frengor.github.io/UltimateScoreboardsAPI/))
 
 ## Start guide
 
