@@ -13,8 +13,10 @@ The **LATEST version** of the API is the `1.0`.
 * [Adding UltimateScoreboards to your project](./Developer-API#adding-ultimatescoreboards-to-your-project)
   * [Maven](./Developer-API#maven)
   * [Gradle](./Developer-API#gradle)
-  * [Manual](./Developer-API#manual)
+  * [Manually](./Developer-API#manually)
 * [Getting an instance of the API](./Developer-API#getting-an-instance-of-the-api)
+  * [Services Manager](./Developer-API#services-manager)
+  * [Static Access](./Developer-API#static-access)
 * [Example Usage](./Developer-API#example-usage)
   * [Create a line](./Developer-API#create-a-line)
   * [Create a scoreboard](./Developer-API#create-a-scoreboard)
@@ -22,11 +24,11 @@ The **LATEST version** of the API is the `1.0`.
 
 ### Adding UltimateScoreboards to your project
 
-The API is published on [jitpack.io](./https://jitpack.io/#frengor/UltimateScoreboards).
+The API is published on [jitpack.io](https://jitpack.io/#frengor/UltimateScoreboards).
 
 #### Maven
 
-If you're using Maven add these lines to your POM.
+If you're using Maven add these lines to your POM file.
 
 ```xml
 <repositories>
@@ -62,19 +64,36 @@ dependencies {
 }
 ```
 
-#### Manual
+#### Manually
 
-Download the API jar at <https://github.com/frengor/UltimateScoreboards/releases>.
+Download the last API jar from <https://github.com/frengor/UltimateScoreboards/releases>.
 Add it to the build path of your project.
 
 ***
 
 ### Getting an instance of the API
 
-To get an instance of the API from the UltimateScoreboardsAPI class.
+To get an instance of the API you need to use one of the next two method:
+
+> Remember to add `depend: [UltimateScoreboards]` or `softdepend: [UltimateScoreboards]` to your **plugin.yml**.
+
+#### Services Manager
+
 ```java
+RegisteredServiceProvider<UltimateScoreboardsAPI> provider = Bukkit.getServicesManager().getRegistration(UltimateScoreboardsAPI.class);
+if (provider != null) {
+    UltimateScoreboardsAPI api = provider.getProvider();
+}
+```
+
+#### Static Access
+
+```java
+// Returns null if the API hasn't been loaded yet
 UltimateScoreboardsAPI api = UltimateScoreboardsAPI.getAPI();
 ```
+
+***
 
 ### Example Usage
 
@@ -93,7 +112,7 @@ TextLine line = api.craftTextLine("This is a line");
 // Get the API instance
 UltimateScoreboardsAPI api = UltimateScoreboardsAPI.getAPI();
 // Create title
-Line line = api.craftTextLine("&eThis is the title");
+Line title = api.craftTextLine("&eThis is the title");
 // Create some lines
 Line line1 = api.craftSlidingLine("Sliding!!!");
 Line line2 = api.craftSlidingLine("Just another line", true);
