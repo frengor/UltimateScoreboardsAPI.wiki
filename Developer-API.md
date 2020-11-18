@@ -6,7 +6,7 @@ To see a complete usage guide check out the [API Usage](./API-Usage) page.
 
 The **LATEST version** of the API is the `1.0`.
 
-**Javadocs:** <https://us-docs.frengor.com> ([alternative link](https://frengor.github.io/UltimateScoreboardsAPI/))
+**Javadocs:** <https://us-docs.frengor.com> ([alternative link](https://frengor.github.io/UltimateScoreboards/))
 
 ## Start guide
 
