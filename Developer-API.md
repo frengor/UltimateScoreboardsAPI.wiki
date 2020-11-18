@@ -67,6 +67,8 @@ dependencies {
 Download the API jar at <https://github.com/frengor/UltimateScoreboards/releases>.
 Add it to the build path of your project.
 
+***
+
 ### Getting an instance of the API
 
 To get an instance of the API from the UltimateScoreboardsAPI class.
