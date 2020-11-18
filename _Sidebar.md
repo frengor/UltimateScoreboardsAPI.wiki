@@ -14,4 +14,4 @@
 
 * [Developer API](./Developer-API)
   * [Start Guide](./Developer-API#start-guide)
-  * [Usage](./Usage)
+  * [Usage](./API-Usage)
