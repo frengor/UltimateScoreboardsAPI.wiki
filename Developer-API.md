@@ -19,7 +19,7 @@ Javadocs: <https://us-docs.frengor.com> ([alternative link](https://frengor.gith
 
 ### Adding UltimateScoreboards to your project
 
-The API is published on [jitpack.io](./https://jitpack.io/#frengor/UltimateScoreboards)
+The API is published on [jitpack.io](./https://jitpack.io/#frengor/UltimateScoreboards).
 
 #### Maven
 
@@ -66,5 +66,7 @@ Add it to the build path of your project.
 
 ### Getting an instance of the API
 
-Docs: [https://frengor.github.io/UltimateScoreboardsAPI/](https://frengor.github.io/UltimateScoreboardsAPI/)  
-Docs new link: [https://us-docs.frengor.com](https://us-docs.frengor.com)
+To get an instance of the API from the UltimateScoreboardsAPI class.
+```java
+UltimateScoreboardsAPI api = UltimateScoreboardsAPI.getAPI();
+```
