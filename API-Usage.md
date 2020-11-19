@@ -69,4 +69,4 @@ ScoreboardGroup group = api.craftScoreboardGroup(true, () -> {
 
 UltimateScoreboards comes with a lot of events for every situation. Note that it's not guaranteed that events won't be called asynchronously.
 
-For existing events check out the [events package](https://github.com/frengor/UltimateScoreboards/tree/main/src/main/java/com/fren_gor/ultimateScoreboards/api/events) of the API.
+For existing events check out the [events package](https://us-docs.frengor.com/com/fren_gor/ultimateScoreboards/api/events/package-summary.html) of the API.
