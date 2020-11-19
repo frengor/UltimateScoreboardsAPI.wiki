@@ -1,0 +1,16 @@
+```
+ultimatescoreboards.commands
+ultimatescoreboards.commands.*
+
+ultimatescoreboards.commands.help
+ultimatescoreboards.commands.info
+ultimatescoreboards.commands.reload
+ultimatescoreboards.commands.show
+ultimatescoreboards.commands.show.others
+ultimatescoreboards.commands.hide
+ultimatescoreboards.commands.hide.others
+ultimatescoreboards.commands.createscoreboard
+ultimatescoreboards.commands.regenerateexample
+ultimatescoreboards.commands.performancetest
+ultimatescoreboards.commands.performancetest.others
+```
