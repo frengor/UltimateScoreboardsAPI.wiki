@@ -1,9 +1,3 @@
-### UltimateScoreboards command
-
-UltimateScoreboards comes with plenty of commands to handle the plugin behaviour.
-
-Here's a list of every command:
-
 | Command | Explanation |
 | ------- | ------- |
 | `/ultimatescoreboards help` | Prints a list of commands. |
