@@ -15,7 +15,7 @@ Here's a list of every command:
 | `/ultimatescoreboards regenerateexample [-o]` | Regenerates the default example scoreboard. Add the -o option to override existing files. |
 | `/ultimatescoreboards performancetest [player]` | Shows a performance test (the one on the plugin SpigotMC page) to either yourself or another player. |
 
-> For command usage syntax see the [relative wiki page](./Command-Parameters-Syntax).
+> For command usage syntax see the [relative wiki page](./Command-Parameters-Syntax).  
 > For permissions visit the [relative wiki page](./Permissions).
 
 ### Console only commands
