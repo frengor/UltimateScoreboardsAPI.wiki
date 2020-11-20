@@ -21,3 +21,8 @@ Here's a list of every command:
 ### Console only commands
 
 The `/ultimatescoreboards dump` command can be done only by the console to print in a dump file the current state of the plugin. It is used for bug reports.
+
+### Aliases
+
+Instead of `ultimatescoreboards` you can use the shorter `ul`.  
+**Example:** `/ul info`
