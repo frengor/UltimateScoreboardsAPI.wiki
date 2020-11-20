@@ -1,23 +1,22 @@
 ### UltimateScoreboards command
 
-UltimateScoreboards has only one command, which is `ultimatescoreboards`.
+UltimateScoreboards comes with plenty of commands to handle the plugin behaviour.
 
-**Command syntax:** `/ultimatescoreboards <subcommand> ...`
+Here's a list of every command:
 
-List of every subcommand:
-
-| Subcommand | Explanation | Usage |
+| Command | Explanation | Usage |
 | ------- | ------- | ------- |
-| `help` | Prints a list of commands. | `/ultimatescoreboards help` |
-| `info` | Prints some info about the plugin. | `/ultimatescoreboards info` |
-| `reload` | Reloads the entire configuration or a scoreboard. | `/ultimatescoreboards reload [scoreboard]` |
-| `show` | Shows a scoreboard to either yourself or another player. | `/ultimatescoreboards show <scoreboard> [player]` |
-| `hide` | Hides the current scoreboard of a player" | `/ultimatescoreboards hide [player]` |
-| `createscoreboard` | Creates a scoreboard from template. Add the -o option to override existing files. | `/ultimatescoreboards createscoreboard <scoreboardName> [-o]` |
-| `regenerateexample` | Regenerates the default example scoreboard. Add the -o option to override existing files. | `/ultimatescoreboards regenerateexample [-o]` |
-| `performancetest` | Shows a performance test (the one on the plugin SpigotMC page) to either yourself or another player. | `/ultimatescoreboards performancetest [player]` |
+| `/ultimatescoreboards help` | Prints a list of commands. | `/ultimatescoreboards help` |
+| `/ultimatescoreboards info` | Prints some info about the plugin. | `/ultimatescoreboards info` |
+| `/ultimatescoreboards reload` | Reloads the entire configuration or a scoreboard. | `/ultimatescoreboards reload [scoreboard]` |
+| `/ultimatescoreboards show` | Shows a scoreboard to either yourself or another player. | `/ultimatescoreboards show <scoreboard> [player]` |
+| `/ultimatescoreboards hide` | Hides the current scoreboard of a player" | `/ultimatescoreboards hide [player]` |
+| `/ultimatescoreboards createscoreboard` | Creates a scoreboard from template. Add the -o option to override existing files. | `/ultimatescoreboards createscoreboard <scoreboardName> [-o]` |
+| `/ultimatescoreboards regenerateexample` | Regenerates the default example scoreboard. Add the -o option to override existing files. | `/ultimatescoreboards regenerateexample [-o]` |
+| `/ultimatescoreboards performancetest` | Shows a performance test (the one on the plugin SpigotMC page) to either yourself or another player. | `/ultimatescoreboards performancetest [player]` |
 
-> For command syntax see the [relative wiki page](./Command-Parameters-Syntax).
+> For command usage syntax see the [relative wiki page](./Command-Parameters-Syntax).
+> For permissions visit the [relative wiki page](./Permissions).
 
 ### Console only commands
 
