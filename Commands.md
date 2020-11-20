@@ -24,5 +24,5 @@ The `/ultimatescoreboards dump` command can be done only by the console to print
 
 ### Aliases
 
-Instead of `ultimatescoreboards` you can use the shorter `ul`.  
+Instead of `ultimatescoreboards` you can also use either `ul` or `ulsd`.  
 **Example:** `/ul info`
