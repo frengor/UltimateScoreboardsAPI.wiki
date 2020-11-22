@@ -34,7 +34,7 @@ lines:
 
 ## UltimateScoreboards placeholders
 
-UltimateScoreboards has some built-in placeholders, listed down below:
+UltimateScoreboards comes with some built-in placeholders, listed down below:
 
 | Placeholder | Output |
 | ----------- | ------ |
