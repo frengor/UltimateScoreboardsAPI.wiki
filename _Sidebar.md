@@ -1,3 +1,5 @@
+![Ultimate Scoreboards Logo](https://i.imgur.com/6471I4g.png)
+
 ## Contents
 * [Home](./Home)
 * [Installing](./Installing)
