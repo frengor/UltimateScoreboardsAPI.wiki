@@ -63,6 +63,12 @@ ScoreboardGroup group = api.craftScoreboardGroup(true, () -> {
     Scoreboard scoreboard = api.craftLongScoreboard(title, Arrays.asList(firstLine, secondLine, thirdLine), 2, true);
     return scoreboard;
 });
+
+// ScoreboardGroup#craftScoreboard returns a new scoreboard every time
+// if per-player-scoreboard is set to true, otherwise the same scoreboard.
+// The scoreboards are created using the Supplier above.
+Scoreboard scoreboard = group.craftScoreboard();
+scoreboard.addViewer(aplayer);
 ```
 
 ### UltimateScoreboards Events
