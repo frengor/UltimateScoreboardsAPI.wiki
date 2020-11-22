@@ -34,9 +34,9 @@ title = api.addUpdateFrequency(title, 5);
 // The scoreboard will update every 2 ticks, so the title will update every 10 ticks (0.5 seconds)
 // Ensure uniqueness is set to true
 Scoreboard scoreboard = api.craftLongScoreboard(title, Arrays.asList(firstLine, secondLine, thirdLine), 2, true);
+```
 
-...
-
+```java
 // Remember to dispose the scoreboard when it's no longer in use.
 scoreboard.dispose();
 ```
