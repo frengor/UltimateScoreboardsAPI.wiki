@@ -75,6 +75,8 @@ Scoreboard scoreboard = group.craftScoreboard();
 scoreboard.addViewer(aplayer);
 ```
 
+> **N.B.** Scoreboards crafted by ScoreboardGroups doesn't dispose themselves automatically, even if they are per-player-scoreboards.
+
 ### UltimateScoreboards Events
 
 UltimateScoreboards comes with a lot of events for every situation. Note that it's not guaranteed that events won't be called asynchronously.
