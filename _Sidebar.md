@@ -1,4 +1,4 @@
-![Ultimate Scoreboards Logo](https://i.imgur.com/IVHJGd6.png)
+![Ultimate Scoreboards Logo](https://i.imgur.com/XdA4Bz2.png)
 
 ## Contents
 * [Home](./Home)
