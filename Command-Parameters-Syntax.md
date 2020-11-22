@@ -13,4 +13,4 @@ Common syntax for command parameters:
 | `/ultimatescoreboards reload [scoreboard]` | `/ultimatescoreboards reload` |
 | `/ultimatescoreboards regenerateexample [-o]` | `/ultimatescoreboards regenerateexample -o` |
 
-> **N.B.:** Usually, if in a command a `[player]` parameter appears, it is mandatory when executing the command on console.
+> **N.B.** Usually, if in a command a `[player]` parameter appears, it is mandatory when executing the command on console.
