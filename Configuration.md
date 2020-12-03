@@ -1,4 +1,4 @@
-### Config Wiki Index:
+### Configuration Wiki Index:
 * [Config](./Config)
 * [Scoreboard Config](./Scoreboard-Config)
 * [Scoreboard Types](./Scoreboard-Types)
