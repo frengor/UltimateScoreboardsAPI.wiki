@@ -66,7 +66,7 @@ dependencies {
 
 #### Manually
 
-Download the last API jar from <https://github.com/frengor/UltimateScoreboards/releases>.
+Download the last API jar from [releases](../releases).
 Add it to the build path of your project.
 
 ***
