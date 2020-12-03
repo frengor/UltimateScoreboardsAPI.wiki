@@ -40,7 +40,3 @@ The permission required can be set in the `permission` field.
 ### check-for-new-versions
 
 Whether the plugin should check for updates. Can be either `true` or `false`.
-
-| Field | Value |
-| :----------: | :----------: |
-| `check-for-new-versions` | `true` or `false` |
