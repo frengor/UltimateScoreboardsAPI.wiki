@@ -5,11 +5,13 @@ To create a new scoreboard run the command `ul createscoreboard <scoreboardname>
 
 An example scoreboard can be found [here](../blob/main/src/main/resources/example.yml).
 
-A scoreboard config may be thought as divided into three main parts: general settings, lines settings, line descriptions.
+***
+
+Scoreboard configs may be thought as divided into three main sections: general settings, lines, and lines declaration.
 
 ### General Settings
 
-In the upper part of a scoreboard config there are some options which modify the entire scoreboard behaviour. They're grouped up in the following table.
+In the upper section of a scoreboard config there are some options which modify the entire scoreboard behaviour. They're grouped up in the following table.
 
 |  Field  |  Value  |
 | ------- | ------- |
@@ -18,20 +20,20 @@ In the upper part of a scoreboard config there are some options which modify the
 | `per-player-scoreboard` | Whether scoreboard contains per-player options (like some placeholders)  |
 | `ensure-uniqueness` | Make sure that no line bugs and disappears in certain circumstances. For more information see the [Ensure Uniqueness Problem](./Ensure-Uniqueness-Problem) page |
 
-### Line Settings
+### Lines
 
 After the general settings there are two fields for setting the lines of the scoreboards.
-To actually describe the lines (their text, colors, ect.) see the line descriptions part of the config down below.
+To actually declared the lines (their text, colors, ect.) see the line declarations part of the config down below.
 
 |  Field  |  Value  |
 | ------- | ------- |
-| `title` | The title of the scoreboard. Can either be the name of a line descripted below or some text. |
-| `scoreboard-lines` | The list of the scoreboard lines. Every line can either be the name of a line descripted below or some text. |
+| `title` | The title of the scoreboard. Can either be the name of a line declared below or some text. |
+| `scoreboard-lines` | The list of the scoreboard lines. Every line can either be the name of a line declared below or some text. |
 
-### Line descriptions
+### Lines declaration
 
-The lines used inside the scoreboard can be described in the last part of a scoreboard config under the `lines` field.
-There are three types of line: `TEXT`, `SLIDING`, and `STEP`. For more information about the various line types check out the [relative wiki page](./Scoreboards-Lines).
+The lines used inside `title` and `scoreboard-lines` are declared in the last part of the config under the `lines` field.
+There are three types of line: `TEXT`, `SLIDING`, and `STEP`. For more information check out the [Line Types](./Scoreboards-Lines).
 
 **Example:**  
 ```yaml
