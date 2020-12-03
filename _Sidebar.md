@@ -3,8 +3,8 @@
 ## Contents
 * [Home](./Home)
 * [Installing](./Installing)
-* [Configuration](./Configuration)
-  * [config.yml](./config.yml)
+* Configuration
+  * [Config](./Config)
   * [Scoreboard Config](./Scoreboard-Config)
   * [Scoreboard Types](./Scoreboard-Types)
   * [Scoreboard Lines](./Scoreboards-Lines)
