@@ -3,7 +3,7 @@
 ## Contents
 * [Home](./Home)
 * [Installing](./Installing)
-* Configuration
+* **Configuration**
   * [Config](./Config)
   * [Scoreboard Config](./Scoreboard-Config)
   * [Scoreboard Types](./Scoreboard-Types)
