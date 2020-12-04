@@ -3,7 +3,7 @@ A scoreboard config is a YAML file which describes everithing of a scoreboard. T
 
 To create a new scoreboard run the command `ul createscoreboard <scoreboardname>`, then edit the `<scoreboardname>.yml` file in scoreboards folder.
 
-An example scoreboard can be found [here](../blob/main/src/main/resources/example.yml).
+An **example scoreboard** can be found [here](../blob/main/src/main/resources/example.yml).
 
 ***
 
