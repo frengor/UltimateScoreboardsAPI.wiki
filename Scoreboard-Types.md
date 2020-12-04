@@ -40,7 +40,7 @@ Keep that in mind while setting the scoreboard [`update-frequency`](./Scoreboard
 
 > Compatible with every other plugin.
 
-Lite scoreboards are lighter than Long scoreboard, but lines cannot be as long as long scoreboards' ones.  
+Lite scoreboards are lighter than long scoreboard, but lines are shorter than long's ones.  
 Updates are shown instantly to the players.
 
 ### Static
@@ -51,7 +51,7 @@ Updates are shown instantly to the players.
 
 > Compatible with every other plugin.
 
-Static scoreboards show a fixed scoreboard to the player. This means that static scoreboards don't supports animations!  
+Static scoreboards show a fixed scoreboard to the player. This means that they don't supports animations!  
 Perfect for busy Hub servers, where lines won't usually change.
 
 > Still supports placeholders.
