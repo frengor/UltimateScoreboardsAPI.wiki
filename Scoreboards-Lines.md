@@ -1,8 +1,8 @@
 ### Index:
 * [Lines](./Scoreboards-Lines#lines)
-  * [Text](./Scoreboards-Lines#text)
-  * [Sliding](./Scoreboards-Lines#sliding)
-  * [Step](./Scoreboards-Lines#step)
+  * [Text](./Scoreboards-Lines#text-line)
+  * [Sliding](./Scoreboards-Lines#sliding-line)
+  * [Step](./Scoreboards-Lines#step-line)
 
 ***
 
@@ -24,13 +24,13 @@ lines:
 
 Directly declared lines support only color codes, no placeholders or animations. To add them, lines must be declared under the `lines` section of the config as in the example above. Every line has the `type` field, which can be set to `TEXT`, `SLIDING`, or `STEP`. See down below for the explanation of every type.
 
-### Text
+### Text line
 
 Text lines contains just a line of text. They support colors and placeholders.
 
 **Specific-Line Fields:**  
 | Field | Default Value | Explanation |
-| :---: | :------ ----: | :---------: |
+| :---: | :-----------: | :---------: |
 | `text` | `""` (Empty line) | The text to be displayed. |
 | `update-frequency` | `1` | How many scoreboard updates should the line update. Can be omitted. |
 | `placeholders` | `false` | If text contains placeholders. Can be omitted. |
@@ -52,9 +52,9 @@ lines:
     placeholders: true
 ```
 
-### Sliding
+### Sliding line
 
 
-### Step
+### Step line
 
 
