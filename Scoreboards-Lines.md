@@ -43,11 +43,11 @@ lines:
     text: "&eThis is a line"
   textline2:
     type: TEXT
-    text: "&eThis is a %player_name%"
+    text: "&eYou are %player_name%"
     placeholders: true
   textline3:
     type: TEXT
-    text: "&aThis is a %player_ping%"
+    text: "&aYour ping is %player_ping%"
     update-frequency: 10 # Player ping updates every 10 scoreboard updates
     placeholders: true
 ```
