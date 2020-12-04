@@ -51,6 +51,8 @@ lines:
     update-frequency: 10 # Player ping updates every 10 scoreboard updates
     placeholders: true
 ```
+**Output:**  
+![Scoreboard Image](https://i.imgur.com/xDwXbA0.png)
 
 ## Sliding lines
 
@@ -76,6 +78,8 @@ lines:
     update-frequency: 1
     placeholders: false
 ```
+**Output:**  
+![Scoreboard GIF](https://i.imgur.com/MuV9b7q.gif)
 
 ## Step lines
 
@@ -103,3 +107,5 @@ lines:
     update-frequency: 1
     placeholders: false
 ```
+**Output:**  
+![Scoreboard GIF](https://i.imgur.com/zgLO74X.gif)
