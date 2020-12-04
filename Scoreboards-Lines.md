@@ -1,12 +1,12 @@
 ### Index:
 * [Lines](./Scoreboards-Lines#lines)
-  * [Text](./Scoreboards-Lines#text-line)
-  * [Sliding](./Scoreboards-Lines#sliding-line)
-  * [Step](./Scoreboards-Lines#step-line)
+  * [Text Lines](./Scoreboards-Lines#text-lines)
+  * [Sliding Lines](./Scoreboards-Lines#sliding-lines)
+  * [Step Lines](./Scoreboards-Lines#step-lines)
 
 ***
 
-## Lines
+# Lines
 
 In scoreboard configs, lines can be declared directly under [`scoreboard-lines`](./Scoreboard-Config#lines) or under [`lines`](./Scoreboard-Config#lines-declaration).
 
@@ -24,7 +24,7 @@ lines:
 
 Directly declared lines support only color codes, no placeholders or animations. To add them, lines must be declared under the `lines` section of the config as in the example above. Every line has a `type`, which can be set to `TEXT`, `SLIDING`, or `STEP`. Also, every type require its own fields. See down below for the explanation of every type.
 
-### Text line
+## Text lines
 
 Text lines contain just a line of text. They support colors and placeholders.
 
@@ -33,7 +33,7 @@ Text lines contain just a line of text. They support colors and placeholders.
 | :---: | :-----------: | :---------: |
 | `text` | `""` (Empty line) | The text to be displayed. |
 | `update-frequency` | `1` | How many scoreboard updates should the line update. |
-| `placeholders` | `false` | If text contains placeholders. |
+| `placeholders` | `false` | `true` if text contains placeholders, `false` otherwise. |
 
 **Example:**
 ```yaml
@@ -52,7 +52,7 @@ lines:
     placeholders: true
 ```
 
-### Sliding line
+## Sliding lines
 
 Sliding lines are the best for animations. They make letters appearing from the left, until the text is fully shown.  
 
@@ -63,7 +63,7 @@ Sliding lines are the best for animations. They make letters appearing from the 
 | `skip-blanks` | `true` | `true` if blanks (spaces) should appear together with the next letter to show (like they are "skipped"), `false` otherwise. |
 | `reverse` | `false` | `true` if the letters should appear from the right, `false` otherwise. |
 | `update-frequency` | `1` | How many scoreboard updates should the line update. |
-| `placeholders` | `false` | If text contains placeholders. |
+| `placeholders` | `false` | `true` if text contains placeholders, `false` otherwise. |
 
 **Example:**
 ```yaml
@@ -71,12 +71,35 @@ lines:
   slidingline1:
     type: SLIDING
     text: "&eJust sliding!"
-    update-frequency: 1
     skip-blanks: true
     reverse: false
+    update-frequency: 1
     placeholders: false
 ```
 
-### Step line
+## Step lines
 
+Step lines show a different line of text every update. Those lines are taken from the list of lines defined in the steps field. They are shown sequentially (one after the other) from the top downwards.
 
+**Specific-Line Fields:**  
+| Field | Default Value | Explanation |
+| :---: | :-----------: | :---------: |
+| `steps` | `[]` (Empty list) | A list of lines to be shown. |
+| `update-frequency` | `1` | How many scoreboard updates should the line update. |
+| `placeholders` | `false` | `true` if text contains placeholders, `false` otherwise. |
+
+**Example:**
+```yaml
+lines:
+  slidingline1:
+    type: SLIDING
+    steps:
+      - "&eStep 1"
+      - "&6Line 2"
+      - "&eLine 3"
+      - "&6Line 4"
+      - "&eLine 5"
+      - "&6Line 6"
+    update-frequency: 1
+    placeholders: false
+```
