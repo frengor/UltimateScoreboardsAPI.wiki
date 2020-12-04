@@ -23,7 +23,7 @@ Since 1.13, Mojang removed every limitation to lenght of lines. Hence, the [v1_1
 
 ### Long
 
-| **Title width** | **Line width** | **Lines amount** |
+| **Max title width** | **Max line width** | **Max lines amount** |
 | :-------------: | :------------: | :--------------: |
 | `32 characters (included color codes)` | `60-72 characters (72 without color codes)` | `15 + 1 (title)` |
 
