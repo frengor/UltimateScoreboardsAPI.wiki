@@ -14,7 +14,7 @@ Scoreboard configs may be thought as divided into three main sections: general s
 In the upper section of a scoreboard config there are some options which modify the entire scoreboard behaviour. They're grouped up in the following table.
 
 |  Field  |  Value  |
-| ------- | ------- |
+| :-----: | :-----: |
 | `scoreboard-type` | `LONG`, `LITE`, `STATIC`, or `v1_13` (for more information see [Scoreboard Types](./Scoreboard-Types)) |
 | `update-frequency` | How many ticks should scoreboard update animations and placeholders (1 sec = 20 ticks) |
 | `per-player-scoreboard` | Whether scoreboard contains per-player options (like some placeholders)  |
@@ -25,8 +25,8 @@ In the upper section of a scoreboard config there are some options which modify 
 After the general settings there are two fields for setting the lines of the scoreboards.
 To actually declared the lines (their text, colors, ect.) see the line declarations part of the config down below.
 
-|  Field  |  Value  |
-| ------- | ------- |
+| Field | Value |
+| :---: | :---: |
 | `title` | The title of the scoreboard. Can either be the name of a line declared below or some text. |
 | `scoreboard-lines` | The list of the scoreboard lines. Every line can either be the name of a line declared below or some text. |
 
