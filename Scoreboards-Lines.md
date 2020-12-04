@@ -30,7 +30,7 @@ Text lines contains just a line of text. They support colors and placeholders.
 
 **Specific-Line Fields:**  
 | Field | Default Value | Explanation |
-| :-----: | :-----------: | :-----------: |
+| :---: | :------ ----: | :---------: |
 | `text` | `""` (Empty line) | The text to be displayed. |
 | `update-frequency` | `1` | How many scoreboard updates should the line update. Can be omitted. |
 | `placeholders` | `false` | If text contains placeholders. Can be omitted. |
