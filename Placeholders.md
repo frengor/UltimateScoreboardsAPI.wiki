@@ -37,7 +37,7 @@ lines:
 UltimateScoreboards comes with some built-in placeholders, listed down below:
 
 | Placeholder | Output |
-| ----------- | ------ |
+| :---------: | :----: |
 | `%ultimatescoreboards_currentScoreboard%` | The [name](./Name-of-a-Scoreboard) of the current player scoreboard. `custom` if the scoreboard is created by a plugin (it doesn't exist as a config file) or `none` if the player isn't viewing any scoreboard. |
 | `%ultimatescoreboards_isViewing%` | `true` if the player is viewing a scoreboard, otherwise `false`. |
 | `%ultimatescoreboards_isViewingConfigScoreboard%` | `true` if the player is viewing a scoreboard from a config, otherwise `false`. |
