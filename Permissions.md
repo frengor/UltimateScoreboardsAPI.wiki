@@ -1,5 +1,5 @@
 | Permission | Description |
-| :--------: | :---------: |
+| -------- | --------- |
 | `ultimatescoreboards.commands` | Permission to use the `/ultimatescoreboards` command |
 | `ultimatescoreboards.commands.help` | Permission to use the `/ultimatescoreboards help` command |
 | `ultimatescoreboards.commands.info` | Permission to use the `/ultimatescoreboards info` command |
