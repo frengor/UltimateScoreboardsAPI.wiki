@@ -4,7 +4,7 @@
 | `/ultimatescoreboards info` | Prints some info about the plugin. |
 | `/ultimatescoreboards reload [scoreboard]` | Reloads the entire configuration or a scoreboard. |
 | `/ultimatescoreboards show <scoreboard> [player]` | Shows a scoreboard to either yourself or another player. |
-| `/ultimatescoreboards hide [player]` | Hides the current scoreboard of either yourself or another player" |
+| `/ultimatescoreboards hide [player]` | Hides the current scoreboard of either yourself or another player. |
 | `/ultimatescoreboards createscoreboard <scoreboardName> [-o]` | Creates a scoreboard from template. Add the -o option to override existing files. |
 | `/ultimatescoreboards regenerateexample [-o]` | Regenerates the default example scoreboard. Add the -o option to override existing files. |
 | `/ultimatescoreboards performancetest [player]` | Shows a performance test (the one on the plugin SpigotMC page) to either yourself or another player. |
