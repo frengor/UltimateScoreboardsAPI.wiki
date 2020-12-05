@@ -11,7 +11,7 @@
 ***
 ### Why so many scorboard types?
 
-Let's start from the beginning. Since scoreboards were introduced into the game, they always had a lot of limitations to the lenght of lines. This due to the fact that Mojang hadn't thought that the community would have used scoreboards as we do today. Thus, to get around those limitations, UltimateScoreboards has 4 different scoreboard types, everyone with a different update method. Choose the one that best fits your needs!
+Let's start from the beginning. Since scoreboards were introduced into the game, they always had a lot of limitations to the lenght of lines. This is due to the fact that Mojang hadn't thought the community would have used scoreboards as we do today. Thus, to get around those limitations, UltimateScoreboards has 4 different scoreboard types, everyone with a different update method. Choose the one that best fits your needs!
 
 ### What changes in 1.13
 
