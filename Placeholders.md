@@ -1,6 +1,6 @@
 UltimateScoreboards supports placeholders through [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (PAPI).
 
-To **use placeholders** inside your scoreboards firtly install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+To **use placeholders** inside your scoreboards firstly install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 Download it, then restart the server (**DO NOT RELOAD**) to load it.  
 
 At this point search the placeholders you need on the [PlaceholderAPI wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders), then run the `/papi ecloud download <expansionName>` command to download the placeholders' expansion.
