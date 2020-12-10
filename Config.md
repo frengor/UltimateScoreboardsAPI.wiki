@@ -17,7 +17,7 @@ check-for-new-versions: true
 
 Here is a detailed description of every section:
 
-### default-scoreboard
+## default-scoreboard
 
 In this section is possible to handle how UltimateScoreboards should behave when a player joins.  
 There are three type of action, settable in the `type` field: NONE, EVERYONE, or PERM:  
@@ -37,6 +37,6 @@ The permission required can be set in the `permission` field.
 | `default-scoreboard-name` | The name of the default scoreboard. It should be the [name of a scoreboard](./Name-of-a-Scoreboard). |
 | `permission` | A valid permission |
 
-### check-for-new-versions
+## check-for-new-versions
 
 Whether the plugin should check for updates. Can be either `true` or `false`.
