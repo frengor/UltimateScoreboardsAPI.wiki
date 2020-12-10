@@ -1,3 +1,11 @@
+UltimateScoreboards config is divided into:
+* A **config file**, containing the basic plugin settings
+* **Scoreboard configurations**, containing the settings of the various scoreboards.
+
+To get started, visit the [config page](./Config) or the [scoreboard configuration page](./Scoreboard-Config) to start creating scoreboards.
+
+***
+
 ### Configuration Wiki Index:
 * [Config](./Config)
 * [Scoreboard Config](./Scoreboard-Config)
