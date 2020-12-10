@@ -1,19 +1,19 @@
 ![Ultimate Scoreboards Logo](https://i.imgur.com/XdA4Bz2.png)
 
 ## Contents
-* [Home](./Home)
-* [Installing](./Installing)
-* [Configuration](./Configuration)
+* [**Home**](./Home)
+* [**Installing**](./Installing)
+* [**Configuration**](./Configuration)
   * [Config](./Config)
   * [Scoreboard Config](./Scoreboard-Config)
   * [Scoreboard Types](./Scoreboard-Types)
   * [Scoreboard Lines](./Scoreboards-Lines)
-* [Commands](./Commands)
-* [Permissions](./Permissions)
-* [Placeholders](./Placeholders)
+* [**Commands**](./Commands)
+* [**Permissions**](./Permissions)
+* [**Placeholders**](./Placeholders)
 
 ### Developers
 
-* [Developer API](./Developer-API)
+* [**Developer API**](./Developer-API)
   * [Start Guide](./Developer-API#start-guide)
   * [Usage](./API-Usage)
