@@ -9,8 +9,8 @@
 | `/ultimatescoreboards regenerateexample [-o]` | Regenerates the default example scoreboard. Add the -o option to override existing files. |
 | `/ultimatescoreboards performancetest [player]` | Shows a performance test (the one on the plugin SpigotMC page) to either yourself or another player. |
 
-> For command usage syntax see the [relative wiki page](./Command-Parameters-Syntax).  
-> For permissions visit the [relative wiki page](./Permissions).
+> `<param>` means that parameter _param_ is mandartory, whereas `[param]` means that parameter _param_ can be omitted.  
+> If you wish to see permissions visit the [permissions wiki page](./Permissions).
 
 ### Console only commands
 
