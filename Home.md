@@ -1,7 +1,10 @@
-**Welcome to the UltimateScoreboards official wiki!**
+### Welcome to the UltimateScoreboards official wiki!
 
-Here you'll find every information to get UltimateScorboards up and running.
+UltimateScoreboards is a powerful and light plugin to manage scoreboards on your Minecraft server.
+It comes with a ton of features which allows you to easily customize your scoreboards.
 
-To report a bug visit [issues](../issues).
+On the wiki you'll find every information to get UltimateScorboards up and running. To get started visit the [installation page](./Installing) or the [configuration page](./Configuration).
 
-If you are a developer you won't find the UltimateScoreboards source code here, but the official API of the plugin. For more information visit the official [Developer Wiki](./Developer-API) page.
+To report a **bug** visit the [issues page](../issues).
+
+If you are a **developer** you may be interested in visiting the official [Developer Wiki](./Developer-API).
