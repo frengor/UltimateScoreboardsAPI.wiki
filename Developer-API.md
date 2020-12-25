@@ -6,7 +6,7 @@ To see a complete usage guide check out the [API Usage](./API-Usage) page.
 
 The **LATEST version** of the API is the `1.0`.
 
-**Javadocs:** <https://us-docs.frengor.com> ([alternative link](https://frengor.github.io/UltimateScoreboards/))
+**Javadocs:** <https://us-docs.frengor.com> ([alternative link](https://frengor.github.io/UltimateScoreboardsAPI/))
 
 ## Start guide
 
@@ -24,7 +24,7 @@ The **LATEST version** of the API is the `1.0`.
 
 ### Adding UltimateScoreboards to your project
 
-The API is published on [jitpack.io](https://jitpack.io/#frengor/UltimateScoreboards).
+The API is published on [jitpack.io](https://jitpack.io/#frengor/UltimateScoreboardsAPI).
 
 #### Maven
 
@@ -42,7 +42,7 @@ If you're using Maven add these lines to your POM file.
 </dependencies>
     <dependency>
         <groupId>com.github.frengor</groupId>
-        <artifactId>UltimateScoreboards</artifactId>
+        <artifactId>UltimateScoreboardsAPI</artifactId>
         <version>1.0</version>
         <scope>provided</scope>
     </dependency>
@@ -60,7 +60,7 @@ repositories {
 ```
 ```gradle
 dependencies {
-    compileOnly 'com.github.frengor:UltimateScoreboards:1.0'
+    compileOnly 'com.github.frengor:UltimateScoreboardsAPI:1.0'
 }
 ```
 
