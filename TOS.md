@@ -1,4 +1,4 @@
-### Buying UltimateScoreboards("the plugin") you agree to the following Terms of Service:
+**Buying UltimateScoreboards("the plugin") you agree to the following Terms of Service:**
 
   * You won't redistribute nor resell the plugin, in any shape or form.​
   * Purchase is final. No refund or chargeback are allowed.
