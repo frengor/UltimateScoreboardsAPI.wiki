@@ -1,4 +1,4 @@
-To get UltimateScoreboards up and running in around 5 minutes follow the next steps:  
+To get UltimateScoreboards up and running follow the next steps:  
 
 1. Purchase and download the last version of UltimateScoreboards from [SpigotMc](https://www.spigotmc.org/).
 2. Place UltimateScoreboards in the `plugins` folder.
