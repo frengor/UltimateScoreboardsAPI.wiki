@@ -11,7 +11,6 @@
 * [**Commands**](./Commands)
 * [**Permissions**](./Permissions)
 * [**Placeholders**](./Placeholders)
-* [**Color Codes**](./Color-Codes)
 
 ### Developers
 
