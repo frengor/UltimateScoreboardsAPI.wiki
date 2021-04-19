@@ -24,7 +24,7 @@ The **LATEST version** of the API is the `1.0`.
 
 ### Adding UltimateScoreboards to your project
 
-The API is published on [jitpack.io](https://jitpack.io/#frengor/UltimateScoreboardsAPI).
+The API is published on [jitpack.io](https://jitpack.io/#com.frengor/UltimateScoreboardsAPI).
 
 #### Maven
 
@@ -41,7 +41,7 @@ If you're using Maven add these lines to your POM file.
 ```xml
 </dependencies>
     <dependency>
-        <groupId>com.github.frengor</groupId>
+        <groupId>com.frengor</groupId>
         <artifactId>UltimateScoreboardsAPI</artifactId>
         <version>1.0</version>
         <scope>provided</scope>
@@ -60,7 +60,7 @@ repositories {
 ```
 ```gradle
 dependencies {
-    compileOnly 'com.github.frengor:UltimateScoreboardsAPI:1.0'
+    compileOnly 'com.frengor:UltimateScoreboardsAPI:1.0'
 }
 ```
 
